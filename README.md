@@ -40,13 +40,13 @@ After analyzing the data, the recommended top three cities for new store opening
 2. Highest sales-to-rent ratio, meaning every rupee spent on rent generates the maximum sales, resulting in the best rental efficiency and profit potential.
 3. Highest average sales per store while maintaining one of the lowest average rents, showing excellent store performance with controlled operating costs.
 
-**City 2: Delhi**
+**City 2: Jaipur**
 
 1. Among the top-performing cities in total sales and has the second-highest sales-to-rent ratio, making it one of the most cost-efficient markets.
 2. Lowest average rent per customer, indicating lower operational costs for acquiring and serving customers.
 3. Highest customer count, demonstrating strong market demand and significant opportunities for future expansion.
 
-**City 3: Jaipur**
+**City 3: Chennai**
 
 1. One of the highest total sales among all cities, reflecting a strong and stable revenue base.
 2. Second-highest average sales per store after Pune, indicating consistently high-performing outlets.
